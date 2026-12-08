@@ -1,0 +1,1 @@
+import {runSearch} from './search-runtime06.mjs';self.onmessage=({data:{kind,team,options}})=>{try{const data=runSearch(kind,team,options,p=>postMessage({type:'progress',data:p}));postMessage({type:'done',data})}catch(e){postMessage({type:'error',data:e.message})}}

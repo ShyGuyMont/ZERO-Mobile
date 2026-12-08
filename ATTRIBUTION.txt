@@ -1,0 +1,5 @@
+# Artwork in the standalone app
+
+ZERO uses the official-artwork and pixel/item paths in [PokeAPI/sprites](https://github.com/PokeAPI/sprites). It retains remote full-size art where available. The offline image table covers all 384 catalog Pokémon and all 178 held items, including an original ZERO-drawn Leek icon. The hosted edition uses local pixels without requesting remote artwork. Other Pokémon artwork remains the property of its respective owners. Attribution alone does not establish permission for public redistribution. ZERO is unofficial.
+
+Bundled competitive sources are identified in Meta and each profile. No personal workspace data ships in this package.
